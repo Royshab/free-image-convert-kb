@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisualShrink | Ultra Image Compressor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-slider">
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');"></div>
+    </div>
+
+    <div class="glass-container">
+        <header>
+            <h1>Visual<span>Shrink</span></h1>
+            <p>Compress MB to KB with Zero Quality Loss</p>
+        </header>
+
+        <div class="upload-zone" id="drop-zone">
+            <input type="file" id="image-input" hidden accept="image/*">
+            <div class="icon">🖼️</div>
+            <p id="file-name">Drag & Drop or Click to Upload</p>
+        </div>
+
+        <div id="processing" class="hidden">
+            <div class="spinner"></div>
+            <p>Smart Compression in Progress...</p>
+        </div>
+
+        <div id="result-area" class="hidden">
+            <div class="stats">
+                <div>
+                    <span>Before</span>
+                    <p id="old-size">0 MB</p>
+                </div>
+                <div class="arrow">➡️</div>
+                <div>
+                    <span>After</span>
+                    <p id="new-size">0 KB</p>
+                </div>
+            </div>
+            <a id="download-btn" class="download-btn">Download Compressed Image</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
